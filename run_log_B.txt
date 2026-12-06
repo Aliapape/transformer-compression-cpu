@@ -1,0 +1,58 @@
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 54471.48it/s]
+DistilBERT: 36 target layers, 42.5M weights
+  DistilBERT    FP32                   acc=0.9106 nz=1.00 (36s)
+  DistilBERT    RTN-8                  acc=0.9094 nz=0.99 (43s)
+  DistilBERT    RTN-4                  acc=0.8991 nz=0.76 (41s)
+  DistilBERT    RTN-4 g128             acc=0.9071 nz=0.83 (32s)
+  DistilBERT    RTN-3 g128             acc=0.9071 nz=0.61 (38s)
+  DistilBERT    Mag-30%                acc=0.9014 nz=0.70 (49s)
+  DistilBERT    Mag-50%                acc=0.8853 nz=0.50 (38s)
+  DistilBERT    Mag-70%                acc=0.8085 nz=0.30 (50s)
+  DistilBERT    Wanda-50%              acc=0.8991 nz=0.50 (50s)
+  DistilBERT    Wanda-70%              acc=0.7271 nz=0.30 (39s)
+  DistilBERT    2:4 Mag                acc=0.8555 nz=0.50 (34s)
+  DistilBERT    2:4 Wanda              acc=0.8589 nz=0.50 (46s)
+  DistilBERT    SVD-75%                acc=0.8589 nz=1.00 (305s)
+  DistilBERT    SVD-50%                acc=0.8234 nz=1.00 (405s)
+  DistilBERT    Wanda-50%+RTN-4 g128   acc=0.8968 nz=0.50 (14s)
+  DistilBERT    INT8 dynamic           acc=0.8991 nz=1.00 (7s)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 47514.80it/s]
+BERT-base: 72 target layers, 84.9M weights
+  BERT-base     FP32                   acc=0.9243 nz=1.00 (26s)
+  BERT-base     RTN-8                  acc=0.9232 nz=0.99 (27s)
+  BERT-base     RTN-4                  acc=0.9094 nz=0.78 (27s)
+  BERT-base     RTN-4 g128             acc=0.9220 nz=0.83 (28s)
+  BERT-base     RTN-3 g128             acc=0.9083 nz=0.62 (28s)
+  BERT-base     Mag-30%                acc=0.9128 nz=0.70 (29s)
+  BERT-base     Mag-50%                acc=0.8888 nz=0.50 (28s)
+  BERT-base     Mag-70%                acc=0.6869 nz=0.30 (29s)
+  BERT-base     Wanda-50%              acc=0.9140 nz=0.50 (29s)
+  BERT-base     Wanda-70%              acc=0.6479 nz=0.30 (29s)
+  BERT-base     2:4 Mag                acc=0.8417 nz=0.50 (28s)
+  BERT-base     2:4 Wanda              acc=0.8681 nz=0.50 (29s)
+  BERT-base     SVD-75%                acc=0.8567 nz=1.00 (50s)
+  BERT-base     SVD-50%                acc=0.7454 nz=1.00 (49s)
+  BERT-base     Wanda-50%+RTN-4 g128   acc=0.9117 nz=0.50 (27s)
+  BERT-base     INT8 dynamic           acc=0.9060 nz=1.00 (12s)
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14523.69it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (443951 > 1024). Running this sequence through the model will result in indexing errors
+GPT-2: 48 target layers, 84.9M weights
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  GPT-2         FP32                   ppl=37.41 nz=1.00 (252s)
+  GPT-2         RTN-8                  ppl=37.41 nz=0.99 (326s)
+  GPT-2         RTN-4                  ppl=55.51 nz=0.76 (320s)
+  GPT-2         RTN-4 g128             ppl=44.25 nz=0.82 (79s)
+  GPT-2         RTN-3 g128             ppl=203.88 nz=0.61 (75s)
+  GPT-2         Mag-30%                ppl=51.57 nz=0.70 (75s)
+  GPT-2         Mag-50%                ppl=620.48 nz=0.50 (73s)
+  GPT-2         Mag-70%                ppl=4583.75 nz=0.30 (75s)
+  GPT-2         Wanda-50%              ppl=57.68 nz=0.50 (76s)
+  GPT-2         Wanda-70%              ppl=573.77 nz=0.30 (78s)
+  GPT-2         2:4 Mag                ppl=639.76 nz=0.50 (76s)
+  GPT-2         2:4 Wanda              ppl=130.32 nz=0.50 (73s)
+  GPT-2         SVD-75%                ppl=2892.59 nz=1.00 (92s)
+  GPT-2         SVD-50%                ppl=5840.72 nz=1.00 (92s)
+  GPT-2         Wanda-50%+RTN-4 g128   ppl=71.11 nz=0.50 (75s)
+  GPT-2         INT8 dynamic           ppl=11707.21 nz=1.00 (67s)
+ALL DONE

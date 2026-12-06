@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:44,  2.76it/s]Loading weights:  42%|████▏     | 123/290 [00:00<00:00, 342.17it/s]Loading weights:  66%|██████▌   | 192/290 [00:00<00:00, 364.02it/s]Loading weights:  86%|████████▌ | 248/290 [00:00<00:00, 369.76it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 333.29it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (460424 > 131072). Running this sequence through the model will result in indexing errors
+Qwen2.5-0.5B: 168 target layers, 357.8M weights
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:05,  2.31it/s]Loading weights:  39%|███▊      | 112/290 [00:00<00:00, 274.97it/s]Loading weights:  61%|██████    | 176/290 [00:00<00:00, 297.86it/s]Loading weights:  78%|███████▊  | 226/290 [00:00<00:00, 311.41it/s]Loading weights:  93%|█████████▎| 270/290 [00:01<00:00, 274.64it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 258.52it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (460424 > 131072). Running this sequence through the model will result in indexing errors
+Qwen2.5-0.5B: 168 target layers, 357.8M weights

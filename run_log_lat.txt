@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 25288.87it/s]
+latency BERT-base {'FP32': 46.133275499414594, 'INT8 dynamic': 16.845256999658886, 'SVD-75%': 28.770737000741065, 'SVD-50%': 19.38445350060647, 'threads': 2}
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 5256.97it/s]
+latency DistilBERT {'FP32': 13.768524499937485, 'INT8 dynamic': 5.5448955008614575, 'SVD-75%': 14.737809500729782, 'SVD-50%': 8.98156050061516, 'threads': 2}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 7031.92it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (287644 > 1024). Running this sequence through the model will result in indexing errors
+latency GPT-2 {'FP32': 127.62287099940295, 'INT8 dynamic': 84.16083099928073, 'SVD-75%': 126.09962399983488, 'SVD-50%': 104.70378900026844, 'threads': 2}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:02,  4.62it/s]Loading weights:  51%|█████▏    | 149/290 [00:00<00:00, 581.78it/s]Loading weights:  84%|████████▍ | 244/290 [00:00<00:00, 706.88it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 621.61it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+latency Qwen2.5-0.5B {'FP32': 537.8859920010655, 'INT8 dynamic': 311.98729400057346, 'SVD-75%': 456.6078544994525, 'SVD-50%': 361.0839169996325, 'threads': 2}
+ALL DONE
